@@ -1,2 +1,6 @@
 flag0:a2cba0e78b4acacc
 flag1:7e7f6cc9a23d769c
+flag2:34236e56b0e12ff2
+flag4:46f47c96e681e5e7
+flag5:8a4e9221d1ce716a
+flag6:c28e544b9988c7ee
