@@ -27,7 +27,7 @@
   "deleted": {
     "insert_id": "p5-samajanav-000027",
     "event": "sshd: Accepted publickey for ops_b1fb26 from 203.0.113.13 ...",
-    "why": "hide the attackers first successful login; the cleanup left a gap and a duplicated adjacent line"
+    "why": "hide the account creation; auth.log has a gap and a duplicated adjacent line"
   },
   "timeline": [
     "2026-11-02T13:10:36-05:00 | first | PHP webshell uploaded via POST /upload.php | /var/log/apache2/access.log:3",
