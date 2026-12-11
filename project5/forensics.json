@@ -26,7 +26,7 @@
   },
   "deleted": {
     "insert_id": "p5-samajanav-000027",
-    "event": "sshd: Accepted publickey for ops_b1fb26 from 203.0.113.13 ...",
+    "event":"Nov  2 13:46:22 lab sshd[1025]: Accepted publickey for ops_b1fb26 from 203.0.113.13 port 42877 ssh2: ED25519 SHA256:QCNH/LfQzAr+TH/xJ97g2uaqXe9UHrk0ibavvmBfp6w",
     "why": "hide the account creation; auth.log has a gap and a duplicated adjacent line"
   },
   "timeline": [
